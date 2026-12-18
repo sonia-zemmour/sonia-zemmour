@@ -1,6 +1,6 @@
 # Sonia Zemmour
 
-**PhD Researcher in Artificial Intelligence | University Lecturer | HPC Engenner**
+**PhD Researcher in Artificial Intelligence | University Lecturer | HPC Engineer**
 
 📍 Algeria · USTHB · LRIA Research Laboratory
 
